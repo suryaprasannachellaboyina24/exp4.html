@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>CSS Selector Forms</title>
+<style>
+p {
+color: #d0ff00;
+}
+#special {
+color: #00ff55;
+font-weight: bold;
+}
+.highlight {
+background-color: #ff0040;
+}
+h1, h2 {
+text-align: center;
+
+}
+* {
+font-family: Arial, sans-serif;
+}
+div p {
+color: #80006f;
+}
+div > span {
+color: #310080;
+}
+h2 + p {
+font-style: italic;
+}
+h2 ~ p {
+font-size: 18px;
+}
+a:hover {
+color: #00ff37;
+}
+p::first-letter {
+font-size: 25px;
+color: brown;
+}
+input[type="text"] {
+border: 2px solid #ff006a;
+}
+</style>
+</head>
+<body>
+<h1>CSS Selector Forms</h1>
+<h2>Simple Selectors</h2>
+<p>This is a paragraph.</p>
+
+<p id="special">This paragraph uses ID selector.</p>
+<p class="highlight">This paragraph uses class selector.</p>
+<div>
+<p>Paragraph inside div (descendant selector).</p>
+<span>Span inside div (child selector).</span>
+</div>
+<h2>Combinator Selectors</h2>
+<p>This paragraph is adjacent to h2.</p>
+<p>This paragraph is a general sibling.</p>
+<h2>Pseudo-class and Pseudo-element</h2>
+<a href="#">Hover over this link</a>
+<p>This paragraph demonstrates pseudo-element.</p>
+<h2>Attribute Selector</h2>
+<input type="text" placeholder="Text field">
+<br><br>
+<input type="password" placeholder="Password field">
+</body>
+</html>
